@@ -1,0 +1,1562 @@
+place,country,date,pm25
+Sarawak,Malaysia,2026-08-01,11
+Sarawak,Malaysia,2026-08-02,10
+Sarawak,Malaysia,2026-08-03,9
+Sarawak,Malaysia,2026-08-04,13
+Sarawak,Malaysia,2026-08-05,20
+Sarawak,Malaysia,2026-08-06,28
+Sarawak,Malaysia,2026-08-07,44
+Sarawak,Malaysia,2026-08-08,52
+Sarawak,Malaysia,2026-08-09,57
+Sarawak,Malaysia,2026-08-10,63
+Sarawak,Malaysia,2026-08-11,66
+Sarawak,Malaysia,2026-08-12,65
+Sarawak,Malaysia,2026-08-13,61
+Sarawak,Malaysia,2026-08-14,58
+Sarawak,Malaysia,2026-08-15,48
+Sarawak,Malaysia,2026-08-16,31
+Sarawak,Malaysia,2026-08-17,28
+Sarawak,Malaysia,2026-08-18,36
+Sarawak,Malaysia,2026-08-19,55
+Sarawak,Malaysia,2026-08-20,76
+Sarawak,Malaysia,2026-08-21,72
+Sarawak,Malaysia,2026-08-22,76
+Sarawak,Malaysia,2026-08-23,56
+Sarawak,Malaysia,2026-08-24,59
+Sarawak,Malaysia,2026-08-25,48
+Sarawak,Malaysia,2026-08-26,40
+Sarawak,Malaysia,2026-08-27,43
+Sarawak,Malaysia,2026-08-28,72
+Sarawak,Malaysia,2026-08-29,111
+Sarawak,Malaysia,2026-08-30,171
+Sarawak,Malaysia,2026-08-31,204
+Sarawak,Malaysia,2026-09-01,199
+Sarawak,Malaysia,2026-09-02,164
+Sarawak,Malaysia,2026-09-03,129
+Sarawak,Malaysia,2026-09-04,148
+Sarawak,Malaysia,2026-09-05,134
+Sarawak,Malaysia,2026-09-06,110
+Sarawak,Malaysia,2026-09-07,121
+Sarawak,Malaysia,2026-09-08,104
+Sarawak,Malaysia,2026-09-09,76
+Sarawak,Malaysia,2026-09-10,71
+Sarawak,Malaysia,2026-09-11,80
+Sarawak,Malaysia,2026-09-12,61
+Sarawak,Malaysia,2026-09-13,42
+Sarawak,Malaysia,2026-09-14,38
+Sarawak,Malaysia,2026-09-15,23
+Sarawak,Malaysia,2026-09-16,17
+Sarawak,Malaysia,2026-09-17,50
+Sarawak,Malaysia,2026-09-18,60
+Sarawak,Malaysia,2026-09-19,62
+Sarawak,Malaysia,2026-09-20,66
+Sarawak,Malaysia,2026-09-21,66
+Sarawak,Malaysia,2026-09-22,75
+Sarawak,Malaysia,2026-09-23,88
+Sarawak,Malaysia,2026-09-24,64
+Sarawak,Malaysia,2026-09-25,36
+Sarawak,Malaysia,2026-09-26,30
+Sarawak,Malaysia,2026-09-27,26
+Sarawak,Malaysia,2026-09-28,33
+Sarawak,Malaysia,2026-09-29,29
+Sarawak,Malaysia,2026-09-30,16
+Sarawak,Malaysia,2026-10-01,17
+Sarawak,Malaysia,2026-10-02,30
+Sarawak,Malaysia,2026-10-03,37
+Sarawak,Malaysia,2026-10-04,37
+Sarawak,Malaysia,2026-10-05,36
+Sarawak,Malaysia,2026-10-06,35
+Sarawak,Malaysia,2026-10-07,35
+Sarawak,Malaysia,2026-10-08,33
+Sarawak,Malaysia,2026-10-09,32
+Sarawak,Malaysia,2026-10-10,37
+Sarawak,Malaysia,2026-10-11,33
+Sarawak,Malaysia,2026-10-12,41
+Sarawak,Malaysia,2026-10-13,38
+Sarawak,Malaysia,2026-10-14,36
+Sarawak,Malaysia,2026-10-15,31
+Sarawak,Malaysia,2026-10-16,21
+Sarawak,Malaysia,2026-10-17,27
+Sarawak,Malaysia,2026-10-18,33
+Sarawak,Malaysia,2026-10-19,29
+Sarawak,Malaysia,2026-10-20,19
+Sarawak,Malaysia,2026-10-21,18
+Sarawak,Malaysia,2026-10-22,28
+Sarawak,Malaysia,2026-10-23,37
+Sarawak,Malaysia,2026-10-24,53
+Sarawak,Malaysia,2026-10-25,58
+Sarawak,Malaysia,2026-10-26,38
+Sarawak,Malaysia,2026-10-27,25
+Sarawak,Malaysia,2026-10-28,17
+Sarawak,Malaysia,2026-10-29,16
+Sarawak,Malaysia,2026-10-30,18
+Sarawak,Malaysia,2026-10-31,12
+Singapore,Singapore,2026-08-01,18
+Singapore,Singapore,2026-08-02,18
+Singapore,Singapore,2026-08-03,21
+Singapore,Singapore,2026-08-04,18
+Singapore,Singapore,2026-08-05,19
+Singapore,Singapore,2026-08-06,25
+Singapore,Singapore,2026-08-07,19
+Singapore,Singapore,2026-08-08,23
+Singapore,Singapore,2026-08-09,25
+Singapore,Singapore,2026-08-10,29
+Singapore,Singapore,2026-08-11,27
+Singapore,Singapore,2026-08-12,25
+Singapore,Singapore,2026-08-13,26
+Singapore,Singapore,2026-08-14,28
+Singapore,Singapore,2026-08-15,27
+Singapore,Singapore,2026-08-16,25
+Singapore,Singapore,2026-08-17,22
+Singapore,Singapore,2026-08-18,24
+Singapore,Singapore,2026-08-19,25
+Singapore,Singapore,2026-08-20,22
+Singapore,Singapore,2026-08-21,24
+Singapore,Singapore,2026-08-22,29
+Singapore,Singapore,2026-08-23,28
+Singapore,Singapore,2026-08-24,40
+Singapore,Singapore,2026-08-25,34
+Singapore,Singapore,2026-08-26,18
+Singapore,Singapore,2026-08-27,27
+Singapore,Singapore,2026-08-28,28
+Singapore,Singapore,2026-08-29,28
+Singapore,Singapore,2026-08-30,24
+Singapore,Singapore,2026-08-31,18
+Singapore,Singapore,2026-09-01,26
+Singapore,Singapore,2026-09-02,26
+Singapore,Singapore,2026-09-03,35
+Singapore,Singapore,2026-09-04,56
+Singapore,Singapore,2026-09-05,39
+Singapore,Singapore,2026-09-06,41
+Singapore,Singapore,2026-09-07,28
+Singapore,Singapore,2026-09-08,33
+Singapore,Singapore,2026-09-09,43
+Singapore,Singapore,2026-09-10,40
+Singapore,Singapore,2026-09-11,32
+Singapore,Singapore,2026-09-12,33
+Singapore,Singapore,2026-09-13,33
+Singapore,Singapore,2026-09-14,71
+Singapore,Singapore,2026-09-15,52
+Singapore,Singapore,2026-09-16,34
+Singapore,Singapore,2026-09-17,42
+Singapore,Singapore,2026-09-18,28
+Singapore,Singapore,2026-09-19,50
+Singapore,Singapore,2026-09-20,38
+Singapore,Singapore,2026-09-21,31
+Singapore,Singapore,2026-09-22,22
+Singapore,Singapore,2026-09-23,26
+Singapore,Singapore,2026-09-24,27
+Singapore,Singapore,2026-09-25,30
+Singapore,Singapore,2026-09-26,51
+Singapore,Singapore,2026-09-27,43
+Singapore,Singapore,2026-09-28,58
+Singapore,Singapore,2026-09-29,79
+Singapore,Singapore,2026-09-30,50
+Singapore,Singapore,2026-10-01,29
+Singapore,Singapore,2026-10-02,37
+Singapore,Singapore,2026-10-03,45
+Singapore,Singapore,2026-10-04,42
+Singapore,Singapore,2026-10-05,70
+Singapore,Singapore,2026-10-06,64
+Singapore,Singapore,2026-10-07,84
+Singapore,Singapore,2026-10-08,74
+Singapore,Singapore,2026-10-09,116
+Singapore,Singapore,2026-10-10,94
+Singapore,Singapore,2026-10-11,85
+Singapore,Singapore,2026-10-12,96
+Singapore,Singapore,2026-10-13,89
+Singapore,Singapore,2026-10-14,122
+Singapore,Singapore,2026-10-15,120
+Singapore,Singapore,2026-10-16,136
+Singapore,Singapore,2026-10-17,126
+Singapore,Singapore,2026-10-18,82
+Singapore,Singapore,2026-10-19,55
+Singapore,Singapore,2026-10-20,65
+Singapore,Singapore,2026-10-21,53
+Singapore,Singapore,2026-10-22,34
+Singapore,Singapore,2026-10-23,59
+Singapore,Singapore,2026-10-24,75
+Singapore,Singapore,2026-10-25,47
+Singapore,Singapore,2026-10-26,26
+Singapore,Singapore,2026-10-27,26
+Singapore,Singapore,2026-10-28,32
+Singapore,Singapore,2026-10-29,28
+Singapore,Singapore,2026-10-30,19
+Singapore,Singapore,2026-10-31,26
+Johor,Malaysia,2026-08-01,18
+Johor,Malaysia,2026-08-02,17
+Johor,Malaysia,2026-08-03,20
+Johor,Malaysia,2026-08-04,18
+Johor,Malaysia,2026-08-05,20
+Johor,Malaysia,2026-08-06,22
+Johor,Malaysia,2026-08-07,19
+Johor,Malaysia,2026-08-08,25
+Johor,Malaysia,2026-08-09,30
+Johor,Malaysia,2026-08-10,31
+Johor,Malaysia,2026-08-11,33
+Johor,Malaysia,2026-08-12,29
+Johor,Malaysia,2026-08-13,32
+Johor,Malaysia,2026-08-14,33
+Johor,Malaysia,2026-08-15,29
+Johor,Malaysia,2026-08-16,27
+Johor,Malaysia,2026-08-17,26
+Johor,Malaysia,2026-08-18,28
+Johor,Malaysia,2026-08-19,25
+Johor,Malaysia,2026-08-20,23
+Johor,Malaysia,2026-08-21,28
+Johor,Malaysia,2026-08-22,32
+Johor,Malaysia,2026-08-23,32
+Johor,Malaysia,2026-08-24,47
+Johor,Malaysia,2026-08-25,44
+Johor,Malaysia,2026-08-26,23
+Johor,Malaysia,2026-08-27,30
+Johor,Malaysia,2026-08-28,34
+Johor,Malaysia,2026-08-29,34
+Johor,Malaysia,2026-08-30,27
+Johor,Malaysia,2026-08-31,19
+Johor,Malaysia,2026-09-01,31
+Johor,Malaysia,2026-09-02,30
+Johor,Malaysia,2026-09-03,37
+Johor,Malaysia,2026-09-04,56
+Johor,Malaysia,2026-09-05,55
+Johor,Malaysia,2026-09-06,51
+Johor,Malaysia,2026-09-07,39
+Johor,Malaysia,2026-09-08,43
+Johor,Malaysia,2026-09-09,55
+Johor,Malaysia,2026-09-10,41
+Johor,Malaysia,2026-09-11,39
+Johor,Malaysia,2026-09-12,34
+Johor,Malaysia,2026-09-13,39
+Johor,Malaysia,2026-09-14,69
+Johor,Malaysia,2026-09-15,62
+Johor,Malaysia,2026-09-16,43
+Johor,Malaysia,2026-09-17,53
+Johor,Malaysia,2026-09-18,45
+Johor,Malaysia,2026-09-19,52
+Johor,Malaysia,2026-09-20,48
+Johor,Malaysia,2026-09-21,35
+Johor,Malaysia,2026-09-22,24
+Johor,Malaysia,2026-09-23,30
+Johor,Malaysia,2026-09-24,29
+Johor,Malaysia,2026-09-25,29
+Johor,Malaysia,2026-09-26,46
+Johor,Malaysia,2026-09-27,34
+Johor,Malaysia,2026-09-28,53
+Johor,Malaysia,2026-09-29,77
+Johor,Malaysia,2026-09-30,45
+Johor,Malaysia,2026-10-01,26
+Johor,Malaysia,2026-10-02,33
+Johor,Malaysia,2026-10-03,48
+Johor,Malaysia,2026-10-04,49
+Johor,Malaysia,2026-10-05,72
+Johor,Malaysia,2026-10-06,95
+Johor,Malaysia,2026-10-07,97
+Johor,Malaysia,2026-10-08,91
+Johor,Malaysia,2026-10-09,116
+Johor,Malaysia,2026-10-10,95
+Johor,Malaysia,2026-10-11,74
+Johor,Malaysia,2026-10-12,78
+Johor,Malaysia,2026-10-13,72
+Johor,Malaysia,2026-10-14,95
+Johor,Malaysia,2026-10-15,96
+Johor,Malaysia,2026-10-16,97
+Johor,Malaysia,2026-10-17,98
+Johor,Malaysia,2026-10-18,76
+Johor,Malaysia,2026-10-19,54
+Johor,Malaysia,2026-10-20,60
+Johor,Malaysia,2026-10-21,49
+Johor,Malaysia,2026-10-22,41
+Johor,Malaysia,2026-10-23,57
+Johor,Malaysia,2026-10-24,67
+Johor,Malaysia,2026-10-25,36
+Johor,Malaysia,2026-10-26,23
+Johor,Malaysia,2026-10-27,30
+Johor,Malaysia,2026-10-28,29
+Johor,Malaysia,2026-10-29,21
+Johor,Malaysia,2026-10-30,18
+Johor,Malaysia,2026-10-31,20
+Negeri Sembilan,Malaysia,2026-08-01,21
+Negeri Sembilan,Malaysia,2026-08-02,16
+Negeri Sembilan,Malaysia,2026-08-03,23
+Negeri Sembilan,Malaysia,2026-08-04,13
+Negeri Sembilan,Malaysia,2026-08-05,19
+Negeri Sembilan,Malaysia,2026-08-06,13
+Negeri Sembilan,Malaysia,2026-08-07,15
+Negeri Sembilan,Malaysia,2026-08-08,27
+Negeri Sembilan,Malaysia,2026-08-09,35
+Negeri Sembilan,Malaysia,2026-08-10,32
+Negeri Sembilan,Malaysia,2026-08-11,38
+Negeri Sembilan,Malaysia,2026-08-12,38
+Negeri Sembilan,Malaysia,2026-08-13,37
+Negeri Sembilan,Malaysia,2026-08-14,38
+Negeri Sembilan,Malaysia,2026-08-15,21
+Negeri Sembilan,Malaysia,2026-08-16,33
+Negeri Sembilan,Malaysia,2026-08-17,24
+Negeri Sembilan,Malaysia,2026-08-18,32
+Negeri Sembilan,Malaysia,2026-08-19,19
+Negeri Sembilan,Malaysia,2026-08-20,11
+Negeri Sembilan,Malaysia,2026-08-21,29
+Negeri Sembilan,Malaysia,2026-08-22,36
+Negeri Sembilan,Malaysia,2026-08-23,40
+Negeri Sembilan,Malaysia,2026-08-24,50
+Negeri Sembilan,Malaysia,2026-08-25,59
+Negeri Sembilan,Malaysia,2026-08-26,44
+Negeri Sembilan,Malaysia,2026-08-27,44
+Negeri Sembilan,Malaysia,2026-08-28,45
+Negeri Sembilan,Malaysia,2026-08-29,53
+Negeri Sembilan,Malaysia,2026-08-30,29
+Negeri Sembilan,Malaysia,2026-08-31,21
+Negeri Sembilan,Malaysia,2026-09-01,42
+Negeri Sembilan,Malaysia,2026-09-02,44
+Negeri Sembilan,Malaysia,2026-09-03,42
+Negeri Sembilan,Malaysia,2026-09-04,35
+Negeri Sembilan,Malaysia,2026-09-05,67
+Negeri Sembilan,Malaysia,2026-09-06,74
+Negeri Sembilan,Malaysia,2026-09-07,61
+Negeri Sembilan,Malaysia,2026-09-08,59
+Negeri Sembilan,Malaysia,2026-09-09,57
+Negeri Sembilan,Malaysia,2026-09-10,25
+Negeri Sembilan,Malaysia,2026-09-11,20
+Negeri Sembilan,Malaysia,2026-09-12,33
+Negeri Sembilan,Malaysia,2026-09-13,45
+Negeri Sembilan,Malaysia,2026-09-14,64
+Negeri Sembilan,Malaysia,2026-09-15,94
+Negeri Sembilan,Malaysia,2026-09-16,64
+Negeri Sembilan,Malaysia,2026-09-17,76
+Negeri Sembilan,Malaysia,2026-09-18,64
+Negeri Sembilan,Malaysia,2026-09-19,46
+Negeri Sembilan,Malaysia,2026-09-20,67
+Negeri Sembilan,Malaysia,2026-09-21,48
+Negeri Sembilan,Malaysia,2026-09-22,24
+Negeri Sembilan,Malaysia,2026-09-23,31
+Negeri Sembilan,Malaysia,2026-09-24,31
+Negeri Sembilan,Malaysia,2026-09-25,31
+Negeri Sembilan,Malaysia,2026-09-26,29
+Negeri Sembilan,Malaysia,2026-09-27,21
+Negeri Sembilan,Malaysia,2026-09-28,44
+Negeri Sembilan,Malaysia,2026-09-29,88
+Negeri Sembilan,Malaysia,2026-09-30,57
+Negeri Sembilan,Malaysia,2026-10-01,44
+Negeri Sembilan,Malaysia,2026-10-02,23
+Negeri Sembilan,Malaysia,2026-10-03,37
+Negeri Sembilan,Malaysia,2026-10-04,47
+Negeri Sembilan,Malaysia,2026-10-05,52
+Negeri Sembilan,Malaysia,2026-10-06,99
+Negeri Sembilan,Malaysia,2026-10-07,101
+Negeri Sembilan,Malaysia,2026-10-08,114
+Negeri Sembilan,Malaysia,2026-10-09,112
+Negeri Sembilan,Malaysia,2026-10-10,67
+Negeri Sembilan,Malaysia,2026-10-11,50
+Negeri Sembilan,Malaysia,2026-10-12,65
+Negeri Sembilan,Malaysia,2026-10-13,73
+Negeri Sembilan,Malaysia,2026-10-14,112
+Negeri Sembilan,Malaysia,2026-10-15,105
+Negeri Sembilan,Malaysia,2026-10-16,93
+Negeri Sembilan,Malaysia,2026-10-17,90
+Negeri Sembilan,Malaysia,2026-10-18,81
+Negeri Sembilan,Malaysia,2026-10-19,68
+Negeri Sembilan,Malaysia,2026-10-20,70
+Negeri Sembilan,Malaysia,2026-10-21,67
+Negeri Sembilan,Malaysia,2026-10-22,65
+Negeri Sembilan,Malaysia,2026-10-23,65
+Negeri Sembilan,Malaysia,2026-10-24,75
+Negeri Sembilan,Malaysia,2026-10-25,21
+Negeri Sembilan,Malaysia,2026-10-26,20
+Negeri Sembilan,Malaysia,2026-10-27,20
+Negeri Sembilan,Malaysia,2026-10-28,17
+Negeri Sembilan,Malaysia,2026-10-29,13
+Negeri Sembilan,Malaysia,2026-10-30,15
+Negeri Sembilan,Malaysia,2026-10-31,21
+Melaka,Malaysia,2026-08-01,18
+Melaka,Malaysia,2026-08-02,17
+Melaka,Malaysia,2026-08-03,20
+Melaka,Malaysia,2026-08-04,14
+Melaka,Malaysia,2026-08-05,23
+Melaka,Malaysia,2026-08-06,15
+Melaka,Malaysia,2026-08-07,17
+Melaka,Malaysia,2026-08-08,26
+Melaka,Malaysia,2026-08-09,31
+Melaka,Malaysia,2026-08-10,28
+Melaka,Malaysia,2026-08-11,39
+Melaka,Malaysia,2026-08-12,35
+Melaka,Malaysia,2026-08-13,34
+Melaka,Malaysia,2026-08-14,34
+Melaka,Malaysia,2026-08-15,19
+Melaka,Malaysia,2026-08-16,31
+Melaka,Malaysia,2026-08-17,28
+Melaka,Malaysia,2026-08-18,32
+Melaka,Malaysia,2026-08-19,16
+Melaka,Malaysia,2026-08-20,14
+Melaka,Malaysia,2026-08-21,31
+Melaka,Malaysia,2026-08-22,44
+Melaka,Malaysia,2026-08-23,37
+Melaka,Malaysia,2026-08-24,47
+Melaka,Malaysia,2026-08-25,55
+Melaka,Malaysia,2026-08-26,27
+Melaka,Malaysia,2026-08-27,32
+Melaka,Malaysia,2026-08-28,37
+Melaka,Malaysia,2026-08-29,36
+Melaka,Malaysia,2026-08-30,29
+Melaka,Malaysia,2026-08-31,19
+Melaka,Malaysia,2026-09-01,33
+Melaka,Malaysia,2026-09-02,36
+Melaka,Malaysia,2026-09-03,38
+Melaka,Malaysia,2026-09-04,40
+Melaka,Malaysia,2026-09-05,64
+Melaka,Malaysia,2026-09-06,56
+Melaka,Malaysia,2026-09-07,52
+Melaka,Malaysia,2026-09-08,52
+Melaka,Malaysia,2026-09-09,58
+Melaka,Malaysia,2026-09-10,29
+Melaka,Malaysia,2026-09-11,28
+Melaka,Malaysia,2026-09-12,28
+Melaka,Malaysia,2026-09-13,40
+Melaka,Malaysia,2026-09-14,50
+Melaka,Malaysia,2026-09-15,68
+Melaka,Malaysia,2026-09-16,56
+Melaka,Malaysia,2026-09-17,68
+Melaka,Malaysia,2026-09-18,57
+Melaka,Malaysia,2026-09-19,45
+Melaka,Malaysia,2026-09-20,58
+Melaka,Malaysia,2026-09-21,37
+Melaka,Malaysia,2026-09-22,24
+Melaka,Malaysia,2026-09-23,40
+Melaka,Malaysia,2026-09-24,30
+Melaka,Malaysia,2026-09-25,33
+Melaka,Malaysia,2026-09-26,25
+Melaka,Malaysia,2026-09-27,12
+Melaka,Malaysia,2026-09-28,48
+Melaka,Malaysia,2026-09-29,81
+Melaka,Malaysia,2026-09-30,45
+Melaka,Malaysia,2026-10-01,35
+Melaka,Malaysia,2026-10-02,20
+Melaka,Malaysia,2026-10-03,36
+Melaka,Malaysia,2026-10-04,46
+Melaka,Malaysia,2026-10-05,48
+Melaka,Malaysia,2026-10-06,86
+Melaka,Malaysia,2026-10-07,97
+Melaka,Malaysia,2026-10-08,105
+Melaka,Malaysia,2026-10-09,113
+Melaka,Malaysia,2026-10-10,69
+Melaka,Malaysia,2026-10-11,52
+Melaka,Malaysia,2026-10-12,62
+Melaka,Malaysia,2026-10-13,79
+Melaka,Malaysia,2026-10-14,108
+Melaka,Malaysia,2026-10-15,97
+Melaka,Malaysia,2026-10-16,94
+Melaka,Malaysia,2026-10-17,77
+Melaka,Malaysia,2026-10-18,77
+Melaka,Malaysia,2026-10-19,69
+Melaka,Malaysia,2026-10-20,79
+Melaka,Malaysia,2026-10-21,72
+Melaka,Malaysia,2026-10-22,49
+Melaka,Malaysia,2026-10-23,62
+Melaka,Malaysia,2026-10-24,69
+Melaka,Malaysia,2026-10-25,10
+Melaka,Malaysia,2026-10-26,10
+Melaka,Malaysia,2026-10-27,20
+Melaka,Malaysia,2026-10-28,19
+Melaka,Malaysia,2026-10-29,16
+Melaka,Malaysia,2026-10-30,14
+Melaka,Malaysia,2026-10-31,21
+Putrajaya,Malaysia,2026-08-01,28
+Putrajaya,Malaysia,2026-08-02,23
+Putrajaya,Malaysia,2026-08-03,31
+Putrajaya,Malaysia,2026-08-04,19
+Putrajaya,Malaysia,2026-08-05,27
+Putrajaya,Malaysia,2026-08-06,25
+Putrajaya,Malaysia,2026-08-07,18
+Putrajaya,Malaysia,2026-08-08,41
+Putrajaya,Malaysia,2026-08-09,46
+Putrajaya,Malaysia,2026-08-10,43
+Putrajaya,Malaysia,2026-08-11,50
+Putrajaya,Malaysia,2026-08-12,50
+Putrajaya,Malaysia,2026-08-13,46
+Putrajaya,Malaysia,2026-08-14,43
+Putrajaya,Malaysia,2026-08-15,21
+Putrajaya,Malaysia,2026-08-16,36
+Putrajaya,Malaysia,2026-08-17,28
+Putrajaya,Malaysia,2026-08-18,30
+Putrajaya,Malaysia,2026-08-19,21
+Putrajaya,Malaysia,2026-08-20,11
+Putrajaya,Malaysia,2026-08-21,31
+Putrajaya,Malaysia,2026-08-22,40
+Putrajaya,Malaysia,2026-08-23,43
+Putrajaya,Malaysia,2026-08-24,57
+Putrajaya,Malaysia,2026-08-25,69
+Putrajaya,Malaysia,2026-08-26,52
+Putrajaya,Malaysia,2026-08-27,55
+Putrajaya,Malaysia,2026-08-28,55
+Putrajaya,Malaysia,2026-08-29,63
+Putrajaya,Malaysia,2026-08-30,34
+Putrajaya,Malaysia,2026-08-31,28
+Putrajaya,Malaysia,2026-09-01,49
+Putrajaya,Malaysia,2026-09-02,50
+Putrajaya,Malaysia,2026-09-03,39
+Putrajaya,Malaysia,2026-09-04,26
+Putrajaya,Malaysia,2026-09-05,65
+Putrajaya,Malaysia,2026-09-06,79
+Putrajaya,Malaysia,2026-09-07,69
+Putrajaya,Malaysia,2026-09-08,67
+Putrajaya,Malaysia,2026-09-09,57
+Putrajaya,Malaysia,2026-09-10,26
+Putrajaya,Malaysia,2026-09-11,22
+Putrajaya,Malaysia,2026-09-12,32
+Putrajaya,Malaysia,2026-09-13,48
+Putrajaya,Malaysia,2026-09-14,69
+Putrajaya,Malaysia,2026-09-15,102
+Putrajaya,Malaysia,2026-09-16,79
+Putrajaya,Malaysia,2026-09-17,83
+Putrajaya,Malaysia,2026-09-18,81
+Putrajaya,Malaysia,2026-09-19,57
+Putrajaya,Malaysia,2026-09-20,71
+Putrajaya,Malaysia,2026-09-21,65
+Putrajaya,Malaysia,2026-09-22,25
+Putrajaya,Malaysia,2026-09-23,22
+Putrajaya,Malaysia,2026-09-24,27
+Putrajaya,Malaysia,2026-09-25,25
+Putrajaya,Malaysia,2026-09-26,25
+Putrajaya,Malaysia,2026-09-27,18
+Putrajaya,Malaysia,2026-09-28,41
+Putrajaya,Malaysia,2026-09-29,85
+Putrajaya,Malaysia,2026-09-30,61
+Putrajaya,Malaysia,2026-10-01,43
+Putrajaya,Malaysia,2026-10-02,31
+Putrajaya,Malaysia,2026-10-03,39
+Putrajaya,Malaysia,2026-10-04,50
+Putrajaya,Malaysia,2026-10-05,57
+Putrajaya,Malaysia,2026-10-06,100
+Putrajaya,Malaysia,2026-10-07,108
+Putrajaya,Malaysia,2026-10-08,100
+Putrajaya,Malaysia,2026-10-09,90
+Putrajaya,Malaysia,2026-10-10,61
+Putrajaya,Malaysia,2026-10-11,39
+Putrajaya,Malaysia,2026-10-12,56
+Putrajaya,Malaysia,2026-10-13,73
+Putrajaya,Malaysia,2026-10-14,108
+Putrajaya,Malaysia,2026-10-15,96
+Putrajaya,Malaysia,2026-10-16,73
+Putrajaya,Malaysia,2026-10-17,83
+Putrajaya,Malaysia,2026-10-18,65
+Putrajaya,Malaysia,2026-10-19,61
+Putrajaya,Malaysia,2026-10-20,75
+Putrajaya,Malaysia,2026-10-21,63
+Putrajaya,Malaysia,2026-10-22,56
+Putrajaya,Malaysia,2026-10-23,51
+Putrajaya,Malaysia,2026-10-24,53
+Putrajaya,Malaysia,2026-10-25,14
+Putrajaya,Malaysia,2026-10-26,12
+Putrajaya,Malaysia,2026-10-27,17
+Putrajaya,Malaysia,2026-10-28,14
+Putrajaya,Malaysia,2026-10-29,14
+Putrajaya,Malaysia,2026-10-30,15
+Putrajaya,Malaysia,2026-10-31,27
+Kuala Lumpur,Malaysia,2026-08-01,21
+Kuala Lumpur,Malaysia,2026-08-02,20
+Kuala Lumpur,Malaysia,2026-08-03,23
+Kuala Lumpur,Malaysia,2026-08-04,16
+Kuala Lumpur,Malaysia,2026-08-05,19
+Kuala Lumpur,Malaysia,2026-08-06,18
+Kuala Lumpur,Malaysia,2026-08-07,14
+Kuala Lumpur,Malaysia,2026-08-08,27
+Kuala Lumpur,Malaysia,2026-08-09,33
+Kuala Lumpur,Malaysia,2026-08-10,35
+Kuala Lumpur,Malaysia,2026-08-11,46
+Kuala Lumpur,Malaysia,2026-08-12,45
+Kuala Lumpur,Malaysia,2026-08-13,50
+Kuala Lumpur,Malaysia,2026-08-14,39
+Kuala Lumpur,Malaysia,2026-08-15,19
+Kuala Lumpur,Malaysia,2026-08-16,27
+Kuala Lumpur,Malaysia,2026-08-17,26
+Kuala Lumpur,Malaysia,2026-08-18,27
+Kuala Lumpur,Malaysia,2026-08-19,22
+Kuala Lumpur,Malaysia,2026-08-20,12
+Kuala Lumpur,Malaysia,2026-08-21,31
+Kuala Lumpur,Malaysia,2026-08-22,37
+Kuala Lumpur,Malaysia,2026-08-23,40
+Kuala Lumpur,Malaysia,2026-08-24,55
+Kuala Lumpur,Malaysia,2026-08-25,52
+Kuala Lumpur,Malaysia,2026-08-26,59
+Kuala Lumpur,Malaysia,2026-08-27,61
+Kuala Lumpur,Malaysia,2026-08-28,65
+Kuala Lumpur,Malaysia,2026-08-29,68
+Kuala Lumpur,Malaysia,2026-08-30,35
+Kuala Lumpur,Malaysia,2026-08-31,25
+Kuala Lumpur,Malaysia,2026-09-01,33
+Kuala Lumpur,Malaysia,2026-09-02,46
+Kuala Lumpur,Malaysia,2026-09-03,45
+Kuala Lumpur,Malaysia,2026-09-04,30
+Kuala Lumpur,Malaysia,2026-09-05,56
+Kuala Lumpur,Malaysia,2026-09-06,79
+Kuala Lumpur,Malaysia,2026-09-07,64
+Kuala Lumpur,Malaysia,2026-09-08,81
+Kuala Lumpur,Malaysia,2026-09-09,72
+Kuala Lumpur,Malaysia,2026-09-10,61
+Kuala Lumpur,Malaysia,2026-09-11,26
+Kuala Lumpur,Malaysia,2026-09-12,32
+Kuala Lumpur,Malaysia,2026-09-13,39
+Kuala Lumpur,Malaysia,2026-09-14,67
+Kuala Lumpur,Malaysia,2026-09-15,105
+Kuala Lumpur,Malaysia,2026-09-16,82
+Kuala Lumpur,Malaysia,2026-09-17,65
+Kuala Lumpur,Malaysia,2026-09-18,79
+Kuala Lumpur,Malaysia,2026-09-19,52
+Kuala Lumpur,Malaysia,2026-09-20,52
+Kuala Lumpur,Malaysia,2026-09-21,53
+Kuala Lumpur,Malaysia,2026-09-22,35
+Kuala Lumpur,Malaysia,2026-09-23,30
+Kuala Lumpur,Malaysia,2026-09-24,34
+Kuala Lumpur,Malaysia,2026-09-25,29
+Kuala Lumpur,Malaysia,2026-09-26,23
+Kuala Lumpur,Malaysia,2026-09-27,24
+Kuala Lumpur,Malaysia,2026-09-28,43
+Kuala Lumpur,Malaysia,2026-09-29,87
+Kuala Lumpur,Malaysia,2026-09-30,65
+Kuala Lumpur,Malaysia,2026-10-01,39
+Kuala Lumpur,Malaysia,2026-10-02,41
+Kuala Lumpur,Malaysia,2026-10-03,38
+Kuala Lumpur,Malaysia,2026-10-04,53
+Kuala Lumpur,Malaysia,2026-10-05,50
+Kuala Lumpur,Malaysia,2026-10-06,96
+Kuala Lumpur,Malaysia,2026-10-07,103
+Kuala Lumpur,Malaysia,2026-10-08,95
+Kuala Lumpur,Malaysia,2026-10-09,96
+Kuala Lumpur,Malaysia,2026-10-10,75
+Kuala Lumpur,Malaysia,2026-10-11,41
+Kuala Lumpur,Malaysia,2026-10-12,39
+Kuala Lumpur,Malaysia,2026-10-13,65
+Kuala Lumpur,Malaysia,2026-10-14,102
+Kuala Lumpur,Malaysia,2026-10-15,85
+Kuala Lumpur,Malaysia,2026-10-16,64
+Kuala Lumpur,Malaysia,2026-10-17,76
+Kuala Lumpur,Malaysia,2026-10-18,67
+Kuala Lumpur,Malaysia,2026-10-19,79
+Kuala Lumpur,Malaysia,2026-10-20,82
+Kuala Lumpur,Malaysia,2026-10-21,59
+Kuala Lumpur,Malaysia,2026-10-22,59
+Kuala Lumpur,Malaysia,2026-10-23,59
+Kuala Lumpur,Malaysia,2026-10-24,57
+Kuala Lumpur,Malaysia,2026-10-25,26
+Kuala Lumpur,Malaysia,2026-10-26,25
+Kuala Lumpur,Malaysia,2026-10-27,29
+Kuala Lumpur,Malaysia,2026-10-28,28
+Kuala Lumpur,Malaysia,2026-10-29,27
+Kuala Lumpur,Malaysia,2026-10-30,31
+Kuala Lumpur,Malaysia,2026-10-31,30
+Selangor,Malaysia,2026-08-01,25
+Selangor,Malaysia,2026-08-02,25
+Selangor,Malaysia,2026-08-03,31
+Selangor,Malaysia,2026-08-04,16
+Selangor,Malaysia,2026-08-05,28
+Selangor,Malaysia,2026-08-06,21
+Selangor,Malaysia,2026-08-07,20
+Selangor,Malaysia,2026-08-08,35
+Selangor,Malaysia,2026-08-09,41
+Selangor,Malaysia,2026-08-10,40
+Selangor,Malaysia,2026-08-11,45
+Selangor,Malaysia,2026-08-12,47
+Selangor,Malaysia,2026-08-13,46
+Selangor,Malaysia,2026-08-14,39
+Selangor,Malaysia,2026-08-15,20
+Selangor,Malaysia,2026-08-16,36
+Selangor,Malaysia,2026-08-17,32
+Selangor,Malaysia,2026-08-18,36
+Selangor,Malaysia,2026-08-19,21
+Selangor,Malaysia,2026-08-20,13
+Selangor,Malaysia,2026-08-21,34
+Selangor,Malaysia,2026-08-22,41
+Selangor,Malaysia,2026-08-23,50
+Selangor,Malaysia,2026-08-24,58
+Selangor,Malaysia,2026-08-25,61
+Selangor,Malaysia,2026-08-26,45
+Selangor,Malaysia,2026-08-27,49
+Selangor,Malaysia,2026-08-28,47
+Selangor,Malaysia,2026-08-29,58
+Selangor,Malaysia,2026-08-30,28
+Selangor,Malaysia,2026-08-31,24
+Selangor,Malaysia,2026-09-01,44
+Selangor,Malaysia,2026-09-02,43
+Selangor,Malaysia,2026-09-03,35
+Selangor,Malaysia,2026-09-04,26
+Selangor,Malaysia,2026-09-05,56
+Selangor,Malaysia,2026-09-06,76
+Selangor,Malaysia,2026-09-07,77
+Selangor,Malaysia,2026-09-08,68
+Selangor,Malaysia,2026-09-09,52
+Selangor,Malaysia,2026-09-10,27
+Selangor,Malaysia,2026-09-11,29
+Selangor,Malaysia,2026-09-12,27
+Selangor,Malaysia,2026-09-13,38
+Selangor,Malaysia,2026-09-14,66
+Selangor,Malaysia,2026-09-15,95
+Selangor,Malaysia,2026-09-16,70
+Selangor,Malaysia,2026-09-17,72
+Selangor,Malaysia,2026-09-18,67
+Selangor,Malaysia,2026-09-19,46
+Selangor,Malaysia,2026-09-20,52
+Selangor,Malaysia,2026-09-21,46
+Selangor,Malaysia,2026-09-22,25
+Selangor,Malaysia,2026-09-23,28
+Selangor,Malaysia,2026-09-24,30
+Selangor,Malaysia,2026-09-25,28
+Selangor,Malaysia,2026-09-26,26
+Selangor,Malaysia,2026-09-27,17
+Selangor,Malaysia,2026-09-28,40
+Selangor,Malaysia,2026-09-29,87
+Selangor,Malaysia,2026-09-30,58
+Selangor,Malaysia,2026-10-01,44
+Selangor,Malaysia,2026-10-02,25
+Selangor,Malaysia,2026-10-03,32
+Selangor,Malaysia,2026-10-04,43
+Selangor,Malaysia,2026-10-05,36
+Selangor,Malaysia,2026-10-06,85
+Selangor,Malaysia,2026-10-07,89
+Selangor,Malaysia,2026-10-08,86
+Selangor,Malaysia,2026-10-09,85
+Selangor,Malaysia,2026-10-10,47
+Selangor,Malaysia,2026-10-11,29
+Selangor,Malaysia,2026-10-12,35
+Selangor,Malaysia,2026-10-13,61
+Selangor,Malaysia,2026-10-14,103
+Selangor,Malaysia,2026-10-15,96
+Selangor,Malaysia,2026-10-16,78
+Selangor,Malaysia,2026-10-17,80
+Selangor,Malaysia,2026-10-18,63
+Selangor,Malaysia,2026-10-19,65
+Selangor,Malaysia,2026-10-20,75
+Selangor,Malaysia,2026-10-21,60
+Selangor,Malaysia,2026-10-22,60
+Selangor,Malaysia,2026-10-23,50
+Selangor,Malaysia,2026-10-24,39
+Selangor,Malaysia,2026-10-25,14
+Selangor,Malaysia,2026-10-26,12
+Selangor,Malaysia,2026-10-27,16
+Selangor,Malaysia,2026-10-28,17
+Selangor,Malaysia,2026-10-29,15
+Selangor,Malaysia,2026-10-30,14
+Selangor,Malaysia,2026-10-31,27
+Labuan,Malaysia,2026-08-01,8
+Labuan,Malaysia,2026-08-02,8
+Labuan,Malaysia,2026-08-03,6
+Labuan,Malaysia,2026-08-04,7
+Labuan,Malaysia,2026-08-05,7
+Labuan,Malaysia,2026-08-06,14
+Labuan,Malaysia,2026-08-07,29
+Labuan,Malaysia,2026-08-08,39
+Labuan,Malaysia,2026-08-09,44
+Labuan,Malaysia,2026-08-10,40
+Labuan,Malaysia,2026-08-11,44
+Labuan,Malaysia,2026-08-12,38
+Labuan,Malaysia,2026-08-13,25
+Labuan,Malaysia,2026-08-14,28
+Labuan,Malaysia,2026-08-15,32
+Labuan,Malaysia,2026-08-16,26
+Labuan,Malaysia,2026-08-17,17
+Labuan,Malaysia,2026-08-18,19
+Labuan,Malaysia,2026-08-19,32
+Labuan,Malaysia,2026-08-20,25
+Labuan,Malaysia,2026-08-21,27
+Labuan,Malaysia,2026-08-22,39
+Labuan,Malaysia,2026-08-23,37
+Labuan,Malaysia,2026-08-24,29
+Labuan,Malaysia,2026-08-25,21
+Labuan,Malaysia,2026-08-26,19
+Labuan,Malaysia,2026-08-28,26
+Labuan,Malaysia,2026-08-29,34
+Labuan,Malaysia,2026-08-30,67
+Labuan,Malaysia,2026-08-31,85
+Labuan,Malaysia,2026-09-01,98
+Labuan,Malaysia,2026-09-02,83
+Labuan,Malaysia,2026-09-03,59
+Labuan,Malaysia,2026-09-04,55
+Labuan,Malaysia,2026-09-05,96
+Labuan,Malaysia,2026-09-06,63
+Labuan,Malaysia,2026-09-07,61
+Labuan,Malaysia,2026-09-08,46
+Labuan,Malaysia,2026-09-09,28
+Labuan,Malaysia,2026-09-10,46
+Labuan,Malaysia,2026-09-11,42
+Labuan,Malaysia,2026-09-12,29
+Labuan,Malaysia,2026-09-13,18
+Labuan,Malaysia,2026-09-14,18
+Labuan,Malaysia,2026-09-15,19
+Labuan,Malaysia,2026-09-16,13
+Labuan,Malaysia,2026-09-17,17
+Labuan,Malaysia,2026-09-18,20
+Labuan,Malaysia,2026-09-19,33
+Labuan,Malaysia,2026-09-20,49
+Labuan,Malaysia,2026-09-21,42
+Labuan,Malaysia,2026-09-22,41
+Labuan,Malaysia,2026-09-23,48
+Labuan,Malaysia,2026-09-24,34
+Labuan,Malaysia,2026-09-25,21
+Labuan,Malaysia,2026-09-26,25
+Labuan,Malaysia,2026-09-27,16
+Labuan,Malaysia,2026-09-28,13
+Labuan,Malaysia,2026-09-29,18
+Labuan,Malaysia,2026-09-30,22
+Labuan,Malaysia,2026-10-01,12
+Labuan,Malaysia,2026-10-02,18
+Labuan,Malaysia,2026-10-03,18
+Labuan,Malaysia,2026-10-04,21
+Labuan,Malaysia,2026-10-05,18
+Labuan,Malaysia,2026-10-06,17
+Labuan,Malaysia,2026-10-07,14
+Labuan,Malaysia,2026-10-08,18
+Labuan,Malaysia,2026-10-09,29
+Labuan,Malaysia,2026-10-10,37
+Labuan,Malaysia,2026-10-11,35
+Labuan,Malaysia,2026-10-12,22
+Labuan,Malaysia,2026-10-13,21
+Labuan,Malaysia,2026-10-14,33
+Labuan,Malaysia,2026-10-15,35
+Labuan,Malaysia,2026-10-16,25
+Labuan,Malaysia,2026-10-17,20
+Labuan,Malaysia,2026-10-18,15
+Labuan,Malaysia,2026-10-19,11
+Labuan,Malaysia,2026-10-20,19
+Labuan,Malaysia,2026-10-21,15
+Labuan,Malaysia,2026-10-22,25
+Labuan,Malaysia,2026-10-23,36
+Labuan,Malaysia,2026-10-24,31
+Labuan,Malaysia,2026-10-25,19
+Labuan,Malaysia,2026-10-26,15
+Labuan,Malaysia,2026-10-27,12
+Labuan,Malaysia,2026-10-28,13
+Labuan,Malaysia,2026-10-29,18
+Labuan,Malaysia,2026-10-30,15
+Labuan,Malaysia,2026-10-31,7
+Perak,Malaysia,2026-08-01,23
+Perak,Malaysia,2026-08-02,20
+Perak,Malaysia,2026-08-03,20
+Perak,Malaysia,2026-08-04,16
+Perak,Malaysia,2026-08-05,20
+Perak,Malaysia,2026-08-06,23
+Perak,Malaysia,2026-08-07,21
+Perak,Malaysia,2026-08-08,22
+Perak,Malaysia,2026-08-09,27
+Perak,Malaysia,2026-08-10,29
+Perak,Malaysia,2026-08-11,31
+Perak,Malaysia,2026-08-12,37
+Perak,Malaysia,2026-08-13,41
+Perak,Malaysia,2026-08-14,30
+Perak,Malaysia,2026-08-15,15
+Perak,Malaysia,2026-08-16,20
+Perak,Malaysia,2026-08-17,24
+Perak,Malaysia,2026-08-18,29
+Perak,Malaysia,2026-08-19,18
+Perak,Malaysia,2026-08-20,14
+Perak,Malaysia,2026-08-21,27
+Perak,Malaysia,2026-08-22,40
+Perak,Malaysia,2026-08-23,46
+Perak,Malaysia,2026-08-24,54
+Perak,Malaysia,2026-08-25,54
+Perak,Malaysia,2026-08-26,36
+Perak,Malaysia,2026-08-27,45
+Perak,Malaysia,2026-08-28,56
+Perak,Malaysia,2026-08-29,51
+Perak,Malaysia,2026-08-30,39
+Perak,Malaysia,2026-08-31,31
+Perak,Malaysia,2026-09-01,29
+Perak,Malaysia,2026-09-02,36
+Perak,Malaysia,2026-09-03,23
+Perak,Malaysia,2026-09-04,14
+Perak,Malaysia,2026-09-05,17
+Perak,Malaysia,2026-09-06,48
+Perak,Malaysia,2026-09-07,68
+Perak,Malaysia,2026-09-08,60
+Perak,Malaysia,2026-09-09,41
+Perak,Malaysia,2026-09-10,30
+Perak,Malaysia,2026-09-11,18
+Perak,Malaysia,2026-09-12,18
+Perak,Malaysia,2026-09-13,30
+Perak,Malaysia,2026-09-14,47
+Perak,Malaysia,2026-09-15,71
+Perak,Malaysia,2026-09-16,76
+Perak,Malaysia,2026-09-17,79
+Perak,Malaysia,2026-09-18,58
+Perak,Malaysia,2026-09-19,33
+Perak,Malaysia,2026-09-20,26
+Perak,Malaysia,2026-09-21,19
+Perak,Malaysia,2026-09-22,22
+Perak,Malaysia,2026-09-23,17
+Perak,Malaysia,2026-09-24,20
+Perak,Malaysia,2026-09-25,23
+Perak,Malaysia,2026-09-26,18
+Perak,Malaysia,2026-09-27,15
+Perak,Malaysia,2026-09-28,22
+Perak,Malaysia,2026-09-29,45
+Perak,Malaysia,2026-09-30,26
+Perak,Malaysia,2026-10-01,30
+Perak,Malaysia,2026-10-02,29
+Perak,Malaysia,2026-10-03,21
+Perak,Malaysia,2026-10-04,33
+Perak,Malaysia,2026-10-05,31
+Perak,Malaysia,2026-10-06,42
+Perak,Malaysia,2026-10-07,59
+Perak,Malaysia,2026-10-08,71
+Perak,Malaysia,2026-10-09,86
+Perak,Malaysia,2026-10-10,54
+Perak,Malaysia,2026-10-11,20
+Perak,Malaysia,2026-10-12,16
+Perak,Malaysia,2026-10-13,26
+Perak,Malaysia,2026-10-14,48
+Perak,Malaysia,2026-10-15,76
+Perak,Malaysia,2026-10-16,41
+Perak,Malaysia,2026-10-17,40
+Perak,Malaysia,2026-10-18,36
+Perak,Malaysia,2026-10-19,51
+Perak,Malaysia,2026-10-20,43
+Perak,Malaysia,2026-10-21,33
+Perak,Malaysia,2026-10-22,33
+Perak,Malaysia,2026-10-23,33
+Perak,Malaysia,2026-10-24,26
+Perak,Malaysia,2026-10-25,14
+Perak,Malaysia,2026-10-26,12
+Perak,Malaysia,2026-10-27,13
+Perak,Malaysia,2026-10-28,13
+Perak,Malaysia,2026-10-29,11
+Perak,Malaysia,2026-10-30,13
+Perak,Malaysia,2026-10-31,17
+Sabah,Malaysia,2026-08-01,10
+Sabah,Malaysia,2026-08-02,10
+Sabah,Malaysia,2026-08-03,10
+Sabah,Malaysia,2026-08-04,10
+Sabah,Malaysia,2026-08-05,9
+Sabah,Malaysia,2026-08-06,13
+Sabah,Malaysia,2026-08-07,21
+Sabah,Malaysia,2026-08-08,29
+Sabah,Malaysia,2026-08-09,31
+Sabah,Malaysia,2026-08-10,31
+Sabah,Malaysia,2026-08-11,30
+Sabah,Malaysia,2026-08-12,30
+Sabah,Malaysia,2026-08-13,24
+Sabah,Malaysia,2026-08-14,23
+Sabah,Malaysia,2026-08-15,21
+Sabah,Malaysia,2026-08-16,21
+Sabah,Malaysia,2026-08-17,20
+Sabah,Malaysia,2026-08-18,21
+Sabah,Malaysia,2026-08-19,27
+Sabah,Malaysia,2026-08-20,25
+Sabah,Malaysia,2026-08-21,30
+Sabah,Malaysia,2026-08-22,33
+Sabah,Malaysia,2026-08-23,28
+Sabah,Malaysia,2026-08-24,25
+Sabah,Malaysia,2026-08-25,23
+Sabah,Malaysia,2026-08-26,18
+Sabah,Malaysia,2026-08-27,19
+Sabah,Malaysia,2026-08-28,23
+Sabah,Malaysia,2026-08-29,28
+Sabah,Malaysia,2026-08-30,47
+Sabah,Malaysia,2026-08-31,54
+Sabah,Malaysia,2026-09-01,80
+Sabah,Malaysia,2026-09-02,79
+Sabah,Malaysia,2026-09-03,52
+Sabah,Malaysia,2026-09-04,48
+Sabah,Malaysia,2026-09-05,61
+Sabah,Malaysia,2026-09-06,49
+Sabah,Malaysia,2026-09-07,43
+Sabah,Malaysia,2026-09-08,33
+Sabah,Malaysia,2026-09-09,25
+Sabah,Malaysia,2026-09-10,35
+Sabah,Malaysia,2026-09-11,33
+Sabah,Malaysia,2026-09-12,24
+Sabah,Malaysia,2026-09-13,21
+Sabah,Malaysia,2026-09-14,20
+Sabah,Malaysia,2026-09-15,22
+Sabah,Malaysia,2026-09-16,12
+Sabah,Malaysia,2026-09-17,18
+Sabah,Malaysia,2026-09-18,22
+Sabah,Malaysia,2026-09-19,29
+Sabah,Malaysia,2026-09-20,40
+Sabah,Malaysia,2026-09-21,37
+Sabah,Malaysia,2026-09-22,30
+Sabah,Malaysia,2026-09-23,32
+Sabah,Malaysia,2026-09-24,26
+Sabah,Malaysia,2026-09-25,25
+Sabah,Malaysia,2026-09-26,23
+Sabah,Malaysia,2026-09-27,22
+Sabah,Malaysia,2026-09-28,15
+Sabah,Malaysia,2026-09-29,18
+Sabah,Malaysia,2026-09-30,19
+Sabah,Malaysia,2026-10-01,20
+Sabah,Malaysia,2026-10-02,16
+Sabah,Malaysia,2026-10-03,18
+Sabah,Malaysia,2026-10-04,23
+Sabah,Malaysia,2026-10-05,25
+Sabah,Malaysia,2026-10-06,23
+Sabah,Malaysia,2026-10-07,25
+Sabah,Malaysia,2026-10-08,20
+Sabah,Malaysia,2026-10-09,21
+Sabah,Malaysia,2026-10-10,30
+Sabah,Malaysia,2026-10-11,25
+Sabah,Malaysia,2026-10-12,28
+Sabah,Malaysia,2026-10-13,36
+Sabah,Malaysia,2026-10-14,35
+Sabah,Malaysia,2026-10-15,38
+Sabah,Malaysia,2026-10-16,32
+Sabah,Malaysia,2026-10-17,34
+Sabah,Malaysia,2026-10-18,30
+Sabah,Malaysia,2026-10-19,19
+Sabah,Malaysia,2026-10-20,14
+Sabah,Malaysia,2026-10-21,15
+Sabah,Malaysia,2026-10-22,20
+Sabah,Malaysia,2026-10-23,25
+Sabah,Malaysia,2026-10-24,33
+Sabah,Malaysia,2026-10-25,19
+Sabah,Malaysia,2026-10-26,16
+Sabah,Malaysia,2026-10-27,16
+Sabah,Malaysia,2026-10-28,16
+Sabah,Malaysia,2026-10-29,19
+Sabah,Malaysia,2026-10-30,17
+Sabah,Malaysia,2026-10-31,12
+Pahang,Malaysia,2026-08-01,16
+Pahang,Malaysia,2026-08-02,14
+Pahang,Malaysia,2026-08-03,17
+Pahang,Malaysia,2026-08-04,17
+Pahang,Malaysia,2026-08-05,18
+Pahang,Malaysia,2026-08-06,17
+Pahang,Malaysia,2026-08-07,17
+Pahang,Malaysia,2026-08-08,19
+Pahang,Malaysia,2026-08-09,23
+Pahang,Malaysia,2026-08-10,21
+Pahang,Malaysia,2026-08-11,28
+Pahang,Malaysia,2026-08-12,29
+Pahang,Malaysia,2026-08-13,27
+Pahang,Malaysia,2026-08-14,25
+Pahang,Malaysia,2026-08-15,15
+Pahang,Malaysia,2026-08-16,20
+Pahang,Malaysia,2026-08-17,18
+Pahang,Malaysia,2026-08-18,21
+Pahang,Malaysia,2026-08-19,14
+Pahang,Malaysia,2026-08-20,12
+Pahang,Malaysia,2026-08-21,21
+Pahang,Malaysia,2026-08-22,21
+Pahang,Malaysia,2026-08-23,24
+Pahang,Malaysia,2026-08-24,30
+Pahang,Malaysia,2026-08-25,34
+Pahang,Malaysia,2026-08-26,24
+Pahang,Malaysia,2026-08-27,19
+Pahang,Malaysia,2026-08-28,26
+Pahang,Malaysia,2026-08-29,25
+Pahang,Malaysia,2026-08-30,18
+Pahang,Malaysia,2026-08-31,17
+Pahang,Malaysia,2026-09-01,24
+Pahang,Malaysia,2026-09-02,24
+Pahang,Malaysia,2026-09-03,26
+Pahang,Malaysia,2026-09-04,38
+Pahang,Malaysia,2026-09-05,52
+Pahang,Malaysia,2026-09-06,51
+Pahang,Malaysia,2026-09-07,33
+Pahang,Malaysia,2026-09-08,35
+Pahang,Malaysia,2026-09-09,47
+Pahang,Malaysia,2026-09-10,30
+Pahang,Malaysia,2026-09-11,27
+Pahang,Malaysia,2026-09-12,20
+Pahang,Malaysia,2026-09-13,33
+Pahang,Malaysia,2026-09-14,55
+Pahang,Malaysia,2026-09-15,76
+Pahang,Malaysia,2026-09-16,46
+Pahang,Malaysia,2026-09-17,47
+Pahang,Malaysia,2026-09-18,46
+Pahang,Malaysia,2026-09-19,30
+Pahang,Malaysia,2026-09-20,34
+Pahang,Malaysia,2026-09-21,19
+Pahang,Malaysia,2026-09-22,16
+Pahang,Malaysia,2026-09-23,14
+Pahang,Malaysia,2026-09-24,18
+Pahang,Malaysia,2026-09-25,24
+Pahang,Malaysia,2026-09-26,25
+Pahang,Malaysia,2026-09-27,16
+Pahang,Malaysia,2026-09-28,28
+Pahang,Malaysia,2026-09-29,65
+Pahang,Malaysia,2026-09-30,40
+Pahang,Malaysia,2026-10-01,23
+Pahang,Malaysia,2026-10-02,16
+Pahang,Malaysia,2026-10-03,24
+Pahang,Malaysia,2026-10-04,36
+Pahang,Malaysia,2026-10-05,45
+Pahang,Malaysia,2026-10-06,70
+Pahang,Malaysia,2026-10-07,70
+Pahang,Malaysia,2026-10-08,69
+Pahang,Malaysia,2026-10-09,56
+Pahang,Malaysia,2026-10-10,49
+Pahang,Malaysia,2026-10-11,48
+Pahang,Malaysia,2026-10-12,40
+Pahang,Malaysia,2026-10-13,45
+Pahang,Malaysia,2026-10-14,50
+Pahang,Malaysia,2026-10-15,59
+Pahang,Malaysia,2026-10-16,38
+Pahang,Malaysia,2026-10-17,27
+Pahang,Malaysia,2026-10-18,43
+Pahang,Malaysia,2026-10-19,55
+Pahang,Malaysia,2026-10-20,44
+Pahang,Malaysia,2026-10-21,38
+Pahang,Malaysia,2026-10-22,32
+Pahang,Malaysia,2026-10-23,23
+Pahang,Malaysia,2026-10-24,37
+Pahang,Malaysia,2026-10-25,22
+Pahang,Malaysia,2026-10-26,13
+Pahang,Malaysia,2026-10-27,15
+Pahang,Malaysia,2026-10-28,14
+Pahang,Malaysia,2026-10-29,14
+Pahang,Malaysia,2026-10-30,10
+Pahang,Malaysia,2026-10-31,12
+Penang,Malaysia,2026-08-01,23
+Penang,Malaysia,2026-08-02,24
+Penang,Malaysia,2026-08-03,27
+Penang,Malaysia,2026-08-04,14
+Penang,Malaysia,2026-08-05,13
+Penang,Malaysia,2026-08-06,22
+Penang,Malaysia,2026-08-07,17
+Penang,Malaysia,2026-08-08,18
+Penang,Malaysia,2026-08-09,21
+Penang,Malaysia,2026-08-10,21
+Penang,Malaysia,2026-08-11,22
+Penang,Malaysia,2026-08-12,32
+Penang,Malaysia,2026-08-13,43
+Penang,Malaysia,2026-08-14,15
+Penang,Malaysia,2026-08-15,18
+Penang,Malaysia,2026-08-16,20
+Penang,Malaysia,2026-08-17,19
+Penang,Malaysia,2026-08-18,22
+Penang,Malaysia,2026-08-19,13
+Penang,Malaysia,2026-08-20,15
+Penang,Malaysia,2026-08-21,25
+Penang,Malaysia,2026-08-22,41
+Penang,Malaysia,2026-08-23,48
+Penang,Malaysia,2026-08-24,54
+Penang,Malaysia,2026-08-25,46
+Penang,Malaysia,2026-08-26,37
+Penang,Malaysia,2026-08-27,41
+Penang,Malaysia,2026-08-28,60
+Penang,Malaysia,2026-08-29,52
+Penang,Malaysia,2026-08-30,43
+Penang,Malaysia,2026-08-31,43
+Penang,Malaysia,2026-09-01,31
+Penang,Malaysia,2026-09-02,38
+Penang,Malaysia,2026-09-03,15
+Penang,Malaysia,2026-09-04,7
+Penang,Malaysia,2026-09-05,10
+Penang,Malaysia,2026-09-06,28
+Penang,Malaysia,2026-09-07,30
+Penang,Malaysia,2026-09-08,22
+Penang,Malaysia,2026-09-09,12
+Penang,Malaysia,2026-09-10,13
+Penang,Malaysia,2026-09-11,10
+Penang,Malaysia,2026-09-12,9
+Penang,Malaysia,2026-09-13,24
+Penang,Malaysia,2026-09-14,43
+Penang,Malaysia,2026-09-15,69
+Penang,Malaysia,2026-09-16,68
+Penang,Malaysia,2026-09-17,45
+Penang,Malaysia,2026-09-18,20
+Penang,Malaysia,2026-09-19,13
+Penang,Malaysia,2026-09-20,15
+Penang,Malaysia,2026-09-21,13
+Penang,Malaysia,2026-09-22,18
+Penang,Malaysia,2026-09-23,17
+Penang,Malaysia,2026-09-24,16
+Penang,Malaysia,2026-09-25,25
+Penang,Malaysia,2026-09-26,26
+Penang,Malaysia,2026-09-27,11
+Penang,Malaysia,2026-09-28,19
+Penang,Malaysia,2026-09-29,54
+Penang,Malaysia,2026-09-30,22
+Penang,Malaysia,2026-10-01,27
+Penang,Malaysia,2026-10-02,28
+Penang,Malaysia,2026-10-03,20
+Penang,Malaysia,2026-10-04,25
+Penang,Malaysia,2026-10-05,18
+Penang,Malaysia,2026-10-06,21
+Penang,Malaysia,2026-10-07,48
+Penang,Malaysia,2026-10-08,52
+Penang,Malaysia,2026-10-09,52
+Penang,Malaysia,2026-10-10,23
+Penang,Malaysia,2026-10-11,13
+Penang,Malaysia,2026-10-12,15
+Penang,Malaysia,2026-10-13,27
+Penang,Malaysia,2026-10-14,48
+Penang,Malaysia,2026-10-15,32
+Penang,Malaysia,2026-10-16,27
+Penang,Malaysia,2026-10-17,21
+Penang,Malaysia,2026-10-18,24
+Penang,Malaysia,2026-10-19,32
+Penang,Malaysia,2026-10-20,25
+Penang,Malaysia,2026-10-21,27
+Penang,Malaysia,2026-10-22,21
+Penang,Malaysia,2026-10-23,22
+Penang,Malaysia,2026-10-24,18
+Penang,Malaysia,2026-10-25,8
+Penang,Malaysia,2026-10-26,9
+Penang,Malaysia,2026-10-27,12
+Penang,Malaysia,2026-10-28,11
+Penang,Malaysia,2026-10-29,9
+Penang,Malaysia,2026-10-30,13
+Penang,Malaysia,2026-10-31,17
+Terengganu,Malaysia,2026-08-01,16
+Terengganu,Malaysia,2026-08-02,12
+Terengganu,Malaysia,2026-08-03,17
+Terengganu,Malaysia,2026-08-04,16
+Terengganu,Malaysia,2026-08-05,19
+Terengganu,Malaysia,2026-08-06,18
+Terengganu,Malaysia,2026-08-07,21
+Terengganu,Malaysia,2026-08-08,20
+Terengganu,Malaysia,2026-08-09,24
+Terengganu,Malaysia,2026-08-10,20
+Terengganu,Malaysia,2026-08-11,22
+Terengganu,Malaysia,2026-08-12,18
+Terengganu,Malaysia,2026-08-13,25
+Terengganu,Malaysia,2026-08-14,18
+Terengganu,Malaysia,2026-08-15,14
+Terengganu,Malaysia,2026-08-16,18
+Terengganu,Malaysia,2026-08-17,19
+Terengganu,Malaysia,2026-08-18,24
+Terengganu,Malaysia,2026-08-19,17
+Terengganu,Malaysia,2026-08-20,13
+Terengganu,Malaysia,2026-08-21,22
+Terengganu,Malaysia,2026-08-22,24
+Terengganu,Malaysia,2026-08-23,27
+Terengganu,Malaysia,2026-08-24,32
+Terengganu,Malaysia,2026-08-25,35
+Terengganu,Malaysia,2026-08-26,16
+Terengganu,Malaysia,2026-08-27,22
+Terengganu,Malaysia,2026-08-28,22
+Terengganu,Malaysia,2026-08-29,28
+Terengganu,Malaysia,2026-08-30,17
+Terengganu,Malaysia,2026-08-31,25
+Terengganu,Malaysia,2026-09-01,25
+Terengganu,Malaysia,2026-09-02,26
+Terengganu,Malaysia,2026-09-03,22
+Terengganu,Malaysia,2026-09-04,30
+Terengganu,Malaysia,2026-09-05,37
+Terengganu,Malaysia,2026-09-06,43
+Terengganu,Malaysia,2026-09-07,38
+Terengganu,Malaysia,2026-09-08,39
+Terengganu,Malaysia,2026-09-09,30
+Terengganu,Malaysia,2026-09-10,34
+Terengganu,Malaysia,2026-09-11,23
+Terengganu,Malaysia,2026-09-12,17
+Terengganu,Malaysia,2026-09-13,26
+Terengganu,Malaysia,2026-09-14,47
+Terengganu,Malaysia,2026-09-15,63
+Terengganu,Malaysia,2026-09-16,54
+Terengganu,Malaysia,2026-09-17,42
+Terengganu,Malaysia,2026-09-18,34
+Terengganu,Malaysia,2026-09-19,23
+Terengganu,Malaysia,2026-09-20,24
+Terengganu,Malaysia,2026-09-21,15
+Terengganu,Malaysia,2026-09-22,15
+Terengganu,Malaysia,2026-09-23,11
+Terengganu,Malaysia,2026-09-24,12
+Terengganu,Malaysia,2026-09-25,19
+Terengganu,Malaysia,2026-09-26,26
+Terengganu,Malaysia,2026-09-27,13
+Terengganu,Malaysia,2026-09-28,22
+Terengganu,Malaysia,2026-09-29,55
+Terengganu,Malaysia,2026-09-30,42
+Terengganu,Malaysia,2026-10-01,26
+Terengganu,Malaysia,2026-10-02,20
+Terengganu,Malaysia,2026-10-03,20
+Terengganu,Malaysia,2026-10-04,29
+Terengganu,Malaysia,2026-10-05,39
+Terengganu,Malaysia,2026-10-06,55
+Terengganu,Malaysia,2026-10-07,50
+Terengganu,Malaysia,2026-10-08,42
+Terengganu,Malaysia,2026-10-09,36
+Terengganu,Malaysia,2026-10-10,41
+Terengganu,Malaysia,2026-10-11,65
+Terengganu,Malaysia,2026-10-12,37
+Terengganu,Malaysia,2026-10-13,41
+Terengganu,Malaysia,2026-10-14,47
+Terengganu,Malaysia,2026-10-15,43
+Terengganu,Malaysia,2026-10-16,28
+Terengganu,Malaysia,2026-10-17,26
+Terengganu,Malaysia,2026-10-18,20
+Terengganu,Malaysia,2026-10-19,35
+Terengganu,Malaysia,2026-10-20,41
+Terengganu,Malaysia,2026-10-21,30
+Terengganu,Malaysia,2026-10-22,22
+Terengganu,Malaysia,2026-10-23,17
+Terengganu,Malaysia,2026-10-24,30
+Terengganu,Malaysia,2026-10-25,28
+Terengganu,Malaysia,2026-10-26,13
+Terengganu,Malaysia,2026-10-27,9
+Terengganu,Malaysia,2026-10-28,12
+Terengganu,Malaysia,2026-10-29,14
+Terengganu,Malaysia,2026-10-30,9
+Terengganu,Malaysia,2026-10-31,9
+Kedah,Malaysia,2026-08-01,17
+Kedah,Malaysia,2026-08-02,22
+Kedah,Malaysia,2026-08-03,26
+Kedah,Malaysia,2026-08-04,14
+Kedah,Malaysia,2026-08-05,11
+Kedah,Malaysia,2026-08-06,21
+Kedah,Malaysia,2026-08-07,17
+Kedah,Malaysia,2026-08-08,15
+Kedah,Malaysia,2026-08-09,18
+Kedah,Malaysia,2026-08-10,21
+Kedah,Malaysia,2026-08-11,16
+Kedah,Malaysia,2026-08-12,21
+Kedah,Malaysia,2026-08-13,26
+Kedah,Malaysia,2026-08-14,9
+Kedah,Malaysia,2026-08-15,15
+Kedah,Malaysia,2026-08-16,17
+Kedah,Malaysia,2026-08-17,15
+Kedah,Malaysia,2026-08-18,16
+Kedah,Malaysia,2026-08-19,10
+Kedah,Malaysia,2026-08-20,12
+Kedah,Malaysia,2026-08-21,23
+Kedah,Malaysia,2026-08-22,40
+Kedah,Malaysia,2026-08-23,47
+Kedah,Malaysia,2026-08-24,46
+Kedah,Malaysia,2026-08-25,33
+Kedah,Malaysia,2026-08-26,26
+Kedah,Malaysia,2026-08-27,37
+Kedah,Malaysia,2026-08-28,55
+Kedah,Malaysia,2026-08-29,48
+Kedah,Malaysia,2026-08-30,32
+Kedah,Malaysia,2026-08-31,34
+Kedah,Malaysia,2026-09-01,36
+Kedah,Malaysia,2026-09-02,32
+Kedah,Malaysia,2026-09-03,12
+Kedah,Malaysia,2026-09-04,7
+Kedah,Malaysia,2026-09-05,10
+Kedah,Malaysia,2026-09-06,20
+Kedah,Malaysia,2026-09-07,24
+Kedah,Malaysia,2026-09-08,20
+Kedah,Malaysia,2026-09-09,12
+Kedah,Malaysia,2026-09-10,12
+Kedah,Malaysia,2026-09-11,8
+Kedah,Malaysia,2026-09-12,9
+Kedah,Malaysia,2026-09-13,13
+Kedah,Malaysia,2026-09-14,31
+Kedah,Malaysia,2026-09-15,53
+Kedah,Malaysia,2026-09-16,50
+Kedah,Malaysia,2026-09-17,39
+Kedah,Malaysia,2026-09-18,15
+Kedah,Malaysia,2026-09-19,8
+Kedah,Malaysia,2026-09-20,10
+Kedah,Malaysia,2026-09-21,16
+Kedah,Malaysia,2026-09-22,14
+Kedah,Malaysia,2026-09-23,12
+Kedah,Malaysia,2026-09-24,12
+Kedah,Malaysia,2026-09-25,22
+Kedah,Malaysia,2026-09-26,20
+Kedah,Malaysia,2026-09-27,9
+Kedah,Malaysia,2026-09-28,21
+Kedah,Malaysia,2026-09-29,40
+Kedah,Malaysia,2026-09-30,24
+Kedah,Malaysia,2026-10-01,20
+Kedah,Malaysia,2026-10-02,22
+Kedah,Malaysia,2026-10-03,15
+Kedah,Malaysia,2026-10-04,17
+Kedah,Malaysia,2026-10-05,17
+Kedah,Malaysia,2026-10-06,17
+Kedah,Malaysia,2026-10-07,37
+Kedah,Malaysia,2026-10-08,46
+Kedah,Malaysia,2026-10-09,47
+Kedah,Malaysia,2026-10-10,21
+Kedah,Malaysia,2026-10-11,13
+Kedah,Malaysia,2026-10-12,13
+Kedah,Malaysia,2026-10-13,18
+Kedah,Malaysia,2026-10-14,24
+Kedah,Malaysia,2026-10-15,26
+Kedah,Malaysia,2026-10-16,27
+Kedah,Malaysia,2026-10-17,21
+Kedah,Malaysia,2026-10-18,21
+Kedah,Malaysia,2026-10-19,28
+Kedah,Malaysia,2026-10-20,18
+Kedah,Malaysia,2026-10-21,19
+Kedah,Malaysia,2026-10-22,17
+Kedah,Malaysia,2026-10-23,16
+Kedah,Malaysia,2026-10-24,11
+Kedah,Malaysia,2026-10-25,5
+Kedah,Malaysia,2026-10-26,5
+Kedah,Malaysia,2026-10-27,7
+Kedah,Malaysia,2026-10-28,6
+Kedah,Malaysia,2026-10-29,6
+Kedah,Malaysia,2026-10-30,9
+Kedah,Malaysia,2026-10-31,12
+Kelantan,Malaysia,2026-08-01,11
+Kelantan,Malaysia,2026-08-02,13
+Kelantan,Malaysia,2026-08-03,13
+Kelantan,Malaysia,2026-08-04,11
+Kelantan,Malaysia,2026-08-05,12
+Kelantan,Malaysia,2026-08-06,13
+Kelantan,Malaysia,2026-08-07,17
+Kelantan,Malaysia,2026-08-08,19
+Kelantan,Malaysia,2026-08-09,21
+Kelantan,Malaysia,2026-08-10,12
+Kelantan,Malaysia,2026-08-11,15
+Kelantan,Malaysia,2026-08-12,15
+Kelantan,Malaysia,2026-08-13,21
+Kelantan,Malaysia,2026-08-14,9
+Kelantan,Malaysia,2026-08-15,14
+Kelantan,Malaysia,2026-08-16,22
+Kelantan,Malaysia,2026-08-17,18
+Kelantan,Malaysia,2026-08-18,28
+Kelantan,Malaysia,2026-08-19,19
+Kelantan,Malaysia,2026-08-20,18
+Kelantan,Malaysia,2026-08-21,23
+Kelantan,Malaysia,2026-08-22,23
+Kelantan,Malaysia,2026-08-23,21
+Kelantan,Malaysia,2026-08-24,28
+Kelantan,Malaysia,2026-08-25,24
+Kelantan,Malaysia,2026-08-26,10
+Kelantan,Malaysia,2026-08-27,18
+Kelantan,Malaysia,2026-08-28,30
+Kelantan,Malaysia,2026-08-29,30
+Kelantan,Malaysia,2026-08-30,19
+Kelantan,Malaysia,2026-08-31,22
+Kelantan,Malaysia,2026-09-01,20
+Kelantan,Malaysia,2026-09-02,20
+Kelantan,Malaysia,2026-09-03,8
+Kelantan,Malaysia,2026-09-04,11
+Kelantan,Malaysia,2026-09-05,17
+Kelantan,Malaysia,2026-09-06,26
+Kelantan,Malaysia,2026-09-07,27
+Kelantan,Malaysia,2026-09-08,43
+Kelantan,Malaysia,2026-09-09,23
+Kelantan,Malaysia,2026-09-10,21
+Kelantan,Malaysia,2026-09-11,9
+Kelantan,Malaysia,2026-09-12,7
+Kelantan,Malaysia,2026-09-13,12
+Kelantan,Malaysia,2026-09-14,22
+Kelantan,Malaysia,2026-09-15,41
+Kelantan,Malaysia,2026-09-16,54
+Kelantan,Malaysia,2026-09-17,38
+Kelantan,Malaysia,2026-09-18,20
+Kelantan,Malaysia,2026-09-19,14
+Kelantan,Malaysia,2026-09-20,12
+Kelantan,Malaysia,2026-09-21,16
+Kelantan,Malaysia,2026-09-22,18
+Kelantan,Malaysia,2026-09-23,14
+Kelantan,Malaysia,2026-09-24,9
+Kelantan,Malaysia,2026-09-25,15
+Kelantan,Malaysia,2026-09-26,10
+Kelantan,Malaysia,2026-09-27,9
+Kelantan,Malaysia,2026-09-28,18
+Kelantan,Malaysia,2026-09-29,30
+Kelantan,Malaysia,2026-09-30,41
+Kelantan,Malaysia,2026-10-01,22
+Kelantan,Malaysia,2026-10-02,24
+Kelantan,Malaysia,2026-10-03,13
+Kelantan,Malaysia,2026-10-04,18
+Kelantan,Malaysia,2026-10-05,31
+Kelantan,Malaysia,2026-10-06,29
+Kelantan,Malaysia,2026-10-07,43
+Kelantan,Malaysia,2026-10-08,34
+Kelantan,Malaysia,2026-10-09,43
+Kelantan,Malaysia,2026-10-10,28
+Kelantan,Malaysia,2026-10-11,31
+Kelantan,Malaysia,2026-10-12,17
+Kelantan,Malaysia,2026-10-13,19
+Kelantan,Malaysia,2026-10-14,33
+Kelantan,Malaysia,2026-10-15,36
+Kelantan,Malaysia,2026-10-16,28
+Kelantan,Malaysia,2026-10-17,27
+Kelantan,Malaysia,2026-10-18,16
+Kelantan,Malaysia,2026-10-19,19
+Kelantan,Malaysia,2026-10-20,24
+Kelantan,Malaysia,2026-10-21,26
+Kelantan,Malaysia,2026-10-22,27
+Kelantan,Malaysia,2026-10-23,17
+Kelantan,Malaysia,2026-10-24,9
+Kelantan,Malaysia,2026-10-25,13
+Kelantan,Malaysia,2026-10-26,8
+Kelantan,Malaysia,2026-10-27,9
+Kelantan,Malaysia,2026-10-28,7
+Kelantan,Malaysia,2026-10-29,13
+Kelantan,Malaysia,2026-10-30,12
+Kelantan,Malaysia,2026-10-31,18
+Perlis,Malaysia,2026-08-01,12
+Perlis,Malaysia,2026-08-02,18
+Perlis,Malaysia,2026-08-03,26
+Perlis,Malaysia,2026-08-04,10
+Perlis,Malaysia,2026-08-05,6
+Perlis,Malaysia,2026-08-06,14
+Perlis,Malaysia,2026-08-07,9
+Perlis,Malaysia,2026-08-08,9
+Perlis,Malaysia,2026-08-09,7
+Perlis,Malaysia,2026-08-10,10
+Perlis,Malaysia,2026-08-11,10
+Perlis,Malaysia,2026-08-12,7
+Perlis,Malaysia,2026-08-13,9
+Perlis,Malaysia,2026-08-14,3
+Perlis,Malaysia,2026-08-15,14
+Perlis,Malaysia,2026-08-16,13
+Perlis,Malaysia,2026-08-17,9
+Perlis,Malaysia,2026-08-18,4
+Perlis,Malaysia,2026-08-19,6
+Perlis,Malaysia,2026-08-20,8
+Perlis,Malaysia,2026-08-21,16
+Perlis,Malaysia,2026-08-22,32
+Perlis,Malaysia,2026-08-23,43
+Perlis,Malaysia,2026-08-24,39
+Perlis,Malaysia,2026-08-25,14
+Perlis,Malaysia,2026-08-26,9
+Perlis,Malaysia,2026-08-27,23
+Perlis,Malaysia,2026-08-28,50
+Perlis,Malaysia,2026-08-30,12
+Perlis,Malaysia,2026-08-31,14
+Perlis,Malaysia,2026-09-01,19
+Perlis,Malaysia,2026-09-02,23
+Perlis,Malaysia,2026-09-04,6
+Perlis,Malaysia,2026-09-05,7
+Perlis,Malaysia,2026-09-06,10
+Perlis,Malaysia,2026-09-07,11
+Perlis,Malaysia,2026-09-08,10
+Perlis,Malaysia,2026-09-09,8
+Perlis,Malaysia,2026-09-10,7
+Perlis,Malaysia,2026-09-11,4
+Perlis,Malaysia,2026-09-12,6
+Perlis,Malaysia,2026-09-13,5
+Perlis,Malaysia,2026-09-14,19
+Perlis,Malaysia,2026-09-15,36
+Perlis,Malaysia,2026-09-16,34
+Perlis,Malaysia,2026-09-17,25
+Perlis,Malaysia,2026-09-18,7
+Perlis,Malaysia,2026-09-19,6
+Perlis,Malaysia,2026-09-20,7
+Perlis,Malaysia,2026-09-21,14
+Perlis,Malaysia,2026-09-22,9
+Perlis,Malaysia,2026-09-23,8
+Perlis,Malaysia,2026-09-24,8
+Perlis,Malaysia,2026-09-25,15
+Perlis,Malaysia,2026-09-26,12
+Perlis,Malaysia,2026-09-27,9
+Perlis,Malaysia,2026-09-28,18
+Perlis,Malaysia,2026-09-29,25
+Perlis,Malaysia,2026-09-30,24
+Perlis,Malaysia,2026-10-01,14
+Perlis,Malaysia,2026-10-02,17
+Perlis,Malaysia,2026-10-03,7
+Perlis,Malaysia,2026-10-04,11
+Perlis,Malaysia,2026-10-05,12
+Perlis,Malaysia,2026-10-06,6
+Perlis,Malaysia,2026-10-07,26
+Perlis,Malaysia,2026-10-08,44
+Perlis,Malaysia,2026-10-09,31
+Perlis,Malaysia,2026-10-10,15
+Perlis,Malaysia,2026-10-11,11
+Perlis,Malaysia,2026-10-12,11
+Perlis,Malaysia,2026-10-13,14
+Perlis,Malaysia,2026-10-14,13
+Perlis,Malaysia,2026-10-15,20
+Perlis,Malaysia,2026-10-16,20
+Perlis,Malaysia,2026-10-17,21
+Perlis,Malaysia,2026-10-18,16
+Perlis,Malaysia,2026-10-19,14
+Perlis,Malaysia,2026-10-20,12
+Perlis,Malaysia,2026-10-21,20
+Perlis,Malaysia,2026-10-22,20
+Perlis,Malaysia,2026-10-23,15
+Perlis,Malaysia,2026-10-24,8
+Perlis,Malaysia,2026-10-25,5
+Perlis,Malaysia,2026-10-26,7
+Perlis,Malaysia,2026-10-27,7
+Perlis,Malaysia,2026-10-28,7
+Perlis,Malaysia,2026-10-29,8
+Perlis,Malaysia,2026-10-30,7
+Perlis,Malaysia,2026-10-31,8
